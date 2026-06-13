@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goal Traker</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+<body>
+   <div class="navbar">
+    <h1>Goal Traker</h1>
+   </div>
+   <div class="container">
+    <div class="book-container">
+      <h1>Fitness</h1>
+      <h2>Leg Workout</h2>
+      <p>Leg day is a mix of intense effort and heavy breathing. You push through heavy squats and lunges, feeling a deep muscle burn. Immediately after, your legs feel like jelly, making stairs a challenge. Two days later, intense soreness sets in—but the strength and muscle growth make it entirely worth it.</p>
+    <button onclick="deletebook(event)">Delete</button>
+  </div> 
+   </div>
+   <div class="popup-overlay"></div>
+  <div class="popup-box">
+    <h2>Add Goal</h2>
+    <form>
+      <input type="text" placeholder="Goal" id="book-tilte-input">
+      <input type="text" placeholder="Today" id="book-author-input">
+      <textarea placeholder="Short Description" id="short-description-input"></textarea>
+      <button id="add-popup">Add</button>
+      <button id="cancel-popup">Cancel</button>
+    </form>
+  </div>
+   <button class="add-btn" id="addpopup-btn">+</button>
+   
+    <script src="script.js" defer></script>
+</body>
+</html>
